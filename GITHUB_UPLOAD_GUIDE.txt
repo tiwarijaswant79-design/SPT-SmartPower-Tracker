@@ -1,0 +1,47 @@
+SMART POWER TRACKER — GITHUB UPLOAD GUIDE
+==========================================
+
+SUGGESTED REPOSITORY
+Name: smart-power-tracker-esp32-energy-monitor
+Description: ESP32-based energy monitoring and analytics project focused on collecting electrical measurements and turning them into useful consumption insights.
+Topics: smart-power-tracker, esp32, energy-monitoring, energy-analytics, iot, embedded-systems, electricity, power-monitoring, sustainability
+
+CREATE THE REPOSITORY
+1. Sign in to GitHub and create a NEW repository with the name above.
+2. Choose Public only after checking team permissions and IP/public-disclosure terms.
+3. Do NOT initialize with README, .gitignore, or license (already included).
+4. Copy the repository URL.
+
+UPLOAD USING GIT
+Extract Smart_Power_Tracker_GitHub_Repository.zip. Open PowerShell/Terminal in the extracted folder and run:
+
+git init
+git add .
+git commit -m "Initial commit: Smart Power Tracker project documentation"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/smart-power-tracker-esp32-energy-monitor.git
+git push -u origin main
+
+Replace YOUR-USERNAME. If origin already exists, run:
+git remote set-url origin https://github.com/YOUR-USERNAME/smart-power-tracker-esp32-energy-monitor.git
+
+GITHUB ABOUT
+Description: ESP32-based energy monitoring and analytics project.
+Topics: smart-power-tracker, esp32, energy-monitoring, energy-analytics, iot, embedded-systems, electricity, power-monitoring, sustainability
+
+BEFORE PUBLISHING
+[ ] Confirm team names and roles (Ankit, Namita, Priya).
+[ ] Confirm whether Jaswant should be listed as contributor, maintainer, or repository publisher.
+[ ] Add exact ESP32 board and metering sensor/module model.
+[ ] Add actual circuit and safe low-voltage interface documentation.
+[ ] Add verified firmware and dashboard code.
+[ ] Add real prototype images and label simulations/mockups.
+[ ] Replace synthetic sample data only with clearly labelled actual test data.
+[ ] Add measured results and reference-meter comparisons.
+[ ] Confirm CRIG/funding wording and permissions before mentioning amounts or award status.
+[ ] Remove placeholders that are not relevant.
+[ ] Scan for secrets and personal information.
+[ ] Confirm team/institution permissions and review IP implications.
+
+SCOPE NOTE
+This is a documentation starter; it does not contain actual firmware, schematic, sensor driver, or dashboard because exact component/software choices were not supplied. CSV sample values are synthetic. Mains electrical work is dangerous: never connect an ESP32 directly to mains; use appropriately rated isolated hardware and qualified installation/review.
