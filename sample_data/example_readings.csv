@@ -1,0 +1,5 @@
+# SYNTHETIC EXAMPLE DATA ONLY — NOT MEASURED BY THE PROJECT
+device_id,timestamp_utc,voltage_v,current_a,active_power_w,power_factor,energy_kwh_total,frequency_hz
+spt-demo-01,2026-01-01T10:00:00Z,230.0,0.30,55.2,0.80,0.001,50.0
+spt-demo-01,2026-01-01T10:01:00Z,230.2,0.31,57.2,0.80,0.002,50.0
+spt-demo-01,2026-01-01T10:02:00Z,229.8,0.29,53.3,0.80,0.003,50.0
