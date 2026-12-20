@@ -1,0 +1,26 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Build output
+build/
+dist/
+.pio/
+.cache/
+node_modules/
+.venv/
+__pycache__/
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.h
+config.local.*
+*.pem
+*.key
+# Logs / local databases
+*.log
+*.sqlite
+*.db
