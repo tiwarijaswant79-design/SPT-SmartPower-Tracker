@@ -126,3 +126,5 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md). Contributions should identify hardware
 
 ---
 **Smart Power Tracker — making energy use easier to measure, understand, and improve.**
+
+Updates on 22nd DEC
